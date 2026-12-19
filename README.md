@@ -1,11 +1,11 @@
-<p align="center">https://skid.solutions/</p>
+<p align="center">https://discord.gg/skid-solutions/</p>
 
 <p align="center">
   <img src="assets/ss.png" alt="Skid Solutions Banner" width="350" />
   <br>
   <font size="6"><b>OpenAAC1</b></font>
   <br><br>
-  <a href="https://discord.gg/WYjATa6BrU">
+  <a href="https://discord.gg/skid-solutions/">
     <img src="https://img.shields.io/badge/Discord-Skid%20Solutions-18181b?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=09090b" alt="Discord" />
   </a>
   <img src="https://img.shields.io/badge/Version-1.9.10-27272a?style=for-the-badge&labelColor=09090b" alt="Version 1.9.10" />
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/WYjATa6BrU">https://discord.gg/WYjATa6BrU</a>
+  <a href="https://discord.gg/skid-solutions/">https://discord.gg/skid-solutions/</a>
 </p>
 
 <p align="center">
